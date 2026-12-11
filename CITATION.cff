@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: Please cite the AAAI 2027 paper when referencing P2R.
+title: Patches to Regions (P2R)
+authors:
+- given-names: Jialong
+  family-names: Zhong
+- given-names: Miao
+  family-names: Zhang
+- given-names: Tingwei
+  family-names: Liu
+- given-names: Kai
+  family-names: Peng
+- given-names: Baokun
+  family-names: Yue
+- given-names: Leiye
+  family-names: Liu
+- given-names: Jiahong
+  family-names: Jiang
+- given-names: Wei
+  family-names: Ji
+- given-names: Jingjing
+  family-names: Li
+- given-names: Rui
+  family-names: Xu
+- given-names: Yongri
+  family-names: Piao
+repository-code: https://github.com/zjlGO/P2R
+preferred-citation:
+  type: conference-paper
+  authors:
+  - given-names: Jialong
+    family-names: Zhong
+  - given-names: Miao
+    family-names: Zhang
+  - given-names: Tingwei
+    family-names: Liu
+  - given-names: Kai
+    family-names: Peng
+  - given-names: Baokun
+    family-names: Yue
+  - given-names: Leiye
+    family-names: Liu
+  - given-names: Jiahong
+    family-names: Jiang
+  - given-names: Wei
+    family-names: Ji
+  - given-names: Jingjing
+    family-names: Li
+  - given-names: Rui
+    family-names: Xu
+  - given-names: Yongri
+    family-names: Piao
+  title: 'Patches to Regions: Spatially Coherent Diagnostic Region Modeling for Few-Shot Whole
+    Slide Image Classification'
+  collection-title: Proceedings of the AAAI Conference on Artificial Intelligence
+  year: 2027
